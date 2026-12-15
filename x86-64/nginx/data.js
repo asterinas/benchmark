@@ -1,45 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797294772011,
+  "lastUpdate": 1797294772269,
   "repoUrl": "https://github.com/asterinas/asterinas",
   "entries": {
     "http_file4KB_bw": [
-      {
-        "commit": {
-          "author": {
-            "name": "Mike Solar",
-            "username": "Mike-Solar",
-            "email": "iam@mikesolar.cn"
-          },
-          "committer": {
-            "name": "Ruihan Li",
-            "username": "lrh2000",
-            "email": "3329907643@qq.com"
-          },
-          "id": "af0b77c8f11db24ba59b8d2cf29a189281b8e270",
-          "message": "Fix stale frame metadata access via empty `Segment`s",
-          "timestamp": "2026-10-11T06:55:04Z",
-          "url": "https://github.com/asterinas/asterinas/commit/af0b77c8f11db24ba59b8d2cf29a189281b8e270"
-        },
-        "date": 1791762575094,
-        "tool": "customBiggerIsBetter",
-        "title": "Nginx HTTP request performance (virtio-net, 4KB file size)",
-        "description": "ab -n 10000 -c 1 http://10.0.2.15:8080/4096bytes.html",
-        "display": true,
-        "benches": [
-          {
-            "name": "Average HTTP Bandwidth over virtio-net between Host Linux and Guest Linux",
-            "value": "7995.25",
-            "unit": "Requests per second",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average HTTP Bandwidth over virtio-net between Host Linux and Guest Asterinas",
-            "value": "6033.19",
-            "unit": "Requests per second",
-            "extra": "aster_result"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2218,6 +2181,43 @@ window.BENCHMARK_DATA = {
           {
             "name": "Average HTTP Bandwidth over virtio-net between Host Linux and Guest Asterinas",
             "value": "6209.38",
+            "unit": "Requests per second",
+            "extra": "aster_result"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Jianfeng Jiang",
+            "username": "StevenJiang1110",
+            "email": "jiangjianfeng.jjf@antgroup.com"
+          },
+          "committer": {
+            "name": "Ruihan Li",
+            "username": "lrh2000",
+            "email": "3329907643@qq.com"
+          },
+          "id": "8e80b2c2b45f273c9432ad51c2b2383ffad2576e",
+          "message": "Check permissions before delivering `SIGIO` to file owners\n\nF_SETOWN lets a caller select another process to receive asynchronous I/O\nsignals, but delivery previously bypassed permission checks. This allowed\nunprivileged callers to signal processes owned by other users.\n\nSave the setter's real and effective UIDs and compare them with the\nrecipient's current real and saved UIDs when delivering SIGIO, following\nLinux's sigio_perm rules. Silently discard unauthorized signals.\n\nShare asynchronous delivery through a predicate-based helper and add\nregression coverage for UID matching, credential changes, owner updates,\nand observer re-registration.",
+          "timestamp": "2026-12-08T08:19:19Z",
+          "url": "https://github.com/asterinas/asterinas/commit/8e80b2c2b45f273c9432ad51c2b2383ffad2576e"
+        },
+        "date": 1797294772265,
+        "tool": "customBiggerIsBetter",
+        "title": "Nginx HTTP request performance (virtio-net, 4KB file size)",
+        "description": "ab -n 10000 -c 1 http://10.0.2.15:8080/4096bytes.html",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average HTTP Bandwidth over virtio-net between Host Linux and Guest Linux",
+            "value": "8495.90",
+            "unit": "Requests per second",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average HTTP Bandwidth over virtio-net between Host Linux and Guest Asterinas",
+            "value": "6172.80",
             "unit": "Requests per second",
             "extra": "aster_result"
           }
