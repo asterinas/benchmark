@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798162080579,
+  "lastUpdate": 1798162080869,
   "repoUrl": "https://github.com/asterinas/asterinas",
   "entries": {
     "ext2_seq_write_bw": [
@@ -24448,43 +24448,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "name": "Ruihan Li",
-            "username": "lrh2000",
-            "email": "lrh2000@pku.edu.cn"
-          },
-          "committer": {
-            "name": "Qingsong Chen",
-            "username": "cqs21",
-            "email": "changxian.cqs@antgroup.com"
-          },
-          "id": "f40d6222dc140cc278bd110757b52f3f0fb496aa",
-          "message": "Add missing `.PHONY`",
-          "timestamp": "2026-10-18T15:44:25Z",
-          "url": "https://github.com/asterinas/asterinas/commit/f40d6222dc140cc278bd110757b52f3f0fb496aa"
-        },
-        "date": 1792626478753,
-        "tool": "customBiggerIsBetter",
-        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
-        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
-        "display": true,
-        "benches": [
-          {
-            "name": "Average direct I/O file read bandwidth on Linux",
-            "value": "7254.311769",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average direct I/O file read bandwidth on Asterinas",
-            "value": "2674.806741",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "name": "Tonyyang0606",
             "username": "Tonyyang0606",
             "email": "146299767+Tonyyang0606@users.noreply.github.com"
@@ -26660,6 +26623,43 @@ window.BENCHMARK_DATA = {
           {
             "name": "Average direct I/O file read bandwidth on Asterinas",
             "value": "2802.962419",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ruowen Qin",
+            "username": "chinrw",
+            "email": "qinruowen@tlaic.ac.cn"
+          },
+          "committer": {
+            "name": "Tate, Hongliang Tian",
+            "username": "tatetian",
+            "email": "tatetian@gmail.com"
+          },
+          "id": "2a18de486f6d30b05f9d6a6cd2d284f21d7ebc17",
+          "message": "Mount `/root/.cache/nix` as a BuildKit cache in Docker builds\n\n- Keep Nix fetcher, evaluation, and binary-cache metadata out of\n  `osdk-dev`, `prebuilt-nix-packages`, and `kernel-dev` Docker image\n  layers while sharing `/root/.cache/nix` across `RUN` steps and builds\n  on the same BuildKit builder.\n\nSigned-off-by: Ruowen Qin <qinruowen@tlaic.ac.cn>",
+          "timestamp": "2026-12-07T09:00:15Z",
+          "url": "https://github.com/asterinas/asterinas/commit/2a18de486f6d30b05f9d6a6cd2d284f21d7ebc17"
+        },
+        "date": 1798162080864,
+        "tool": "customBiggerIsBetter",
+        "title": "[virtio-fs] The bandwidth of sequential reads (direct I/O, w/o IOMMU)",
+        "description": "fio -filename=/virtiofs/fio-test -size=1G -bs=1M -direct=1",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average direct I/O file read bandwidth on Linux",
+            "value": "6651.722139",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average direct I/O file read bandwidth on Asterinas",
+            "value": "2573.253171",
             "unit": "MB/s",
             "extra": "aster_result"
           }
