@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798159688653,
+  "lastUpdate": 1798159689258,
   "repoUrl": "https://github.com/asterinas/asterinas",
   "entries": {
     "mem_pagefault_lat": [
@@ -53334,43 +53334,6 @@ window.BENCHMARK_DATA = {
       {
         "commit": {
           "author": {
-            "name": "le-monde-bleu",
-            "username": "le-monde-bleu",
-            "email": "2301110750@stu.pku.edu.cn"
-          },
-          "committer": {
-            "name": "Chengjun Chen",
-            "username": "cchanging",
-            "email": "344789491@qq.com"
-          },
-          "id": "586d02fb8fea5e5a78680e46e3cb6a4611c4f4b3",
-          "message": "Fix parent of dynamically created SysTree inodes",
-          "timestamp": "2026-10-14T09:26:36Z",
-          "url": "https://github.com/asterinas/asterinas/commit/586d02fb8fea5e5a78680e46e3cb6a4611c4f4b3"
-        },
-        "date": 1792451659743,
-        "tool": "customBiggerIsBetter",
-        "title": "[Ramfs] The bandwidth of copying data between files",
-        "description": "lmdd",
-        "display": true,
-        "benches": [
-          {
-            "name": "Average file copy bandwidth on Linux",
-            "value": "2216.3135",
-            "unit": "MB/s",
-            "extra": "linux_result"
-          },
-          {
-            "name": "Average file copy bandwidth on Asterinas",
-            "value": "2514.8299",
-            "unit": "MB/s",
-            "extra": "aster_result"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
             "name": "Ruowen Qin",
             "username": "chinrw",
             "email": "chinqrw@gmail.com"
@@ -55546,6 +55509,43 @@ window.BENCHMARK_DATA = {
           {
             "name": "Average file copy bandwidth on Asterinas",
             "value": "2620.0328",
+            "unit": "MB/s",
+            "extra": "aster_result"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Ruowen Qin",
+            "username": "chinrw",
+            "email": "qinruowen@tlaic.ac.cn"
+          },
+          "committer": {
+            "name": "Tate, Hongliang Tian",
+            "username": "tatetian",
+            "email": "tatetian@gmail.com"
+          },
+          "id": "2a18de486f6d30b05f9d6a6cd2d284f21d7ebc17",
+          "message": "Mount `/root/.cache/nix` as a BuildKit cache in Docker builds\n\n- Keep Nix fetcher, evaluation, and binary-cache metadata out of\n  `osdk-dev`, `prebuilt-nix-packages`, and `kernel-dev` Docker image\n  layers while sharing `/root/.cache/nix` across `RUN` steps and builds\n  on the same BuildKit builder.\n\nSigned-off-by: Ruowen Qin <qinruowen@tlaic.ac.cn>",
+          "timestamp": "2026-12-07T09:00:15Z",
+          "url": "https://github.com/asterinas/asterinas/commit/2a18de486f6d30b05f9d6a6cd2d284f21d7ebc17"
+        },
+        "date": 1798159689244,
+        "tool": "customBiggerIsBetter",
+        "title": "[Ramfs] The bandwidth of copying data between files",
+        "description": "lmdd",
+        "display": true,
+        "benches": [
+          {
+            "name": "Average file copy bandwidth on Linux",
+            "value": "2538.7569",
+            "unit": "MB/s",
+            "extra": "linux_result"
+          },
+          {
+            "name": "Average file copy bandwidth on Asterinas",
+            "value": "3152.7601",
             "unit": "MB/s",
             "extra": "aster_result"
           }
